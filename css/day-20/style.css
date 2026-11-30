@@ -16,7 +16,7 @@ body {
   width: 50%;
   border: 2px solid black;
   display: flex;
-  flex-wrap: wrap;
+  flex-wrap: nowrap;
   row-gap: 50px;
   column-gap: 10px;
 }
@@ -38,6 +38,7 @@ body {
   /* flex-shrink: 1; */
   /* order: 1;
   flex-shrink: 2; */
+  flex-shrink: 4;
 }
 
 .card-2 {
