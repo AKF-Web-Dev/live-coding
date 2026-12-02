@@ -1,0 +1,46 @@
+*,
+html {
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+}
+
+/* Grid styles */
+.grid-parent {
+  display: grid;
+  gap: 10px;
+  min-height: 100vh;
+
+  /* we use the below for having the grid column sizes */
+
+  /* Long way to use the same values */
+  /* grid-template-columns: 1fr 1fr 1fr; */
+
+  /* Short version using the repeat function */
+  grid-template-columns: 300px repeat(2, 1fr);
+  grid-template-rows: 80px 1fr 80px;
+
+  /* horizontal alignment */
+  /* justify-content: center;
+  align-items: center; */
+}
+
+.grid-child {
+  background-color: aqua;
+}
+
+/*  */
+.grid-child:nth-child(1) {
+  background-color: blue;
+  grid-row: 1 /5;
+}
+
+.grid-child:nth-child(2) {
+  background-color: silver;
+  grid-column: 2 / 5;
+}
+
+.grid-child:nth-child(5) {
+  background-color: gold;
+  grid-column: 2 / 5;
+}
