@@ -15,19 +15,25 @@ html {
 
 .child:nth-child(1) {
   background-color: silver;
+  grid-area: "header";
 }
 .child:nth-child(2) {
   background-color: lightblue;
+  grid-area: "sidebar";
 }
 .child:nth-child(3) {
   background-color: lightgreen;
+  grid-area: "main-content-1";
 }
 .child:nth-child(4) {
   background-color: lightcoral;
+  grid-area: "main-content-2";
 }
 .child:nth-child(5) {
   background-color: lightyellow;
+  grid-area: "main-content-3";
 }
 .child:nth-child(6) {
   background-color: silver;
+  grid-area: "footer";
 }
