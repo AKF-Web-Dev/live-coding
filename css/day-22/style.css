@@ -1,0 +1,33 @@
+*,
+html {
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+}
+
+.parent {
+  display: grid;
+  gap: 10px;
+  min-height: 100vh;
+  grid-template-columns: 350px repeat(2, 1fr);
+  grid-template-rows: 80px repeat(2, 1fr) 80px;
+}
+
+.child:nth-child(1) {
+  background-color: silver;
+}
+.child:nth-child(2) {
+  background-color: lightblue;
+}
+.child:nth-child(3) {
+  background-color: lightgreen;
+}
+.child:nth-child(4) {
+  background-color: lightcoral;
+}
+.child:nth-child(5) {
+  background-color: lightyellow;
+}
+.child:nth-child(6) {
+  background-color: silver;
+}
