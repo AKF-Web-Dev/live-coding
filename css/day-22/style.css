@@ -11,29 +11,43 @@ html {
   min-height: 100vh;
   grid-template-columns: 350px repeat(2, 1fr);
   grid-template-rows: 80px repeat(2, 1fr) 80px;
-}
 
+  /* grid-template-areas:
+    "header header sidebar"
+    "main-content-3 main-content-4 sidebar"
+    "main-content-1 main-content-2 sidebar"
+    "footer footer sidebar";
+} */
+}
 .child:nth-child(1) {
   background-color: silver;
-  grid-area: "header";
+  /* grid-area: header; */
+  grid-column: span 2;
 }
 .child:nth-child(2) {
   background-color: lightblue;
-  grid-area: "sidebar";
+  /* grid-area: sidebar; */
+
+  grid-row: 1 / span 4;
 }
 .child:nth-child(3) {
   background-color: lightgreen;
-  grid-area: "main-content-1";
+  /* grid-area: main-content-1; */
 }
 .child:nth-child(4) {
   background-color: lightcoral;
-  grid-area: "main-content-2";
+  /* grid-area: main-content-2; */
 }
 .child:nth-child(5) {
   background-color: lightyellow;
-  grid-area: "main-content-3";
+  /* grid-area: main-content-3; */
 }
 .child:nth-child(6) {
+  background-color: lightpink;
+  /* grid-area: main-content-4; */
+}
+.child:nth-child(7) {
   background-color: silver;
-  grid-area: "footer";
+  grid-column: span 2;
+  /* grid-area: footer; */
 }
