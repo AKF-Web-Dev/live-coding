@@ -45,6 +45,24 @@ html {
   grid-area: main-content;
 }
 
+.main-content-container {
+  width: 100%;
+  display: flex;
+  gap: 10px;
+}
+
+.content-box-1,
+.content-box-2,
+.content-box-3 {
+  background-color: blueviolet;
+  border-radius: 10px;
+
+  height: 80px;
+  width: 150px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
 .gallery {
   background-color: lightcoral;
   border-radius: 10px;
