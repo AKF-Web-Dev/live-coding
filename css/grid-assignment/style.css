@@ -17,34 +17,52 @@ html {
 
 .header {
   background-color: lightslategray;
+  border-radius: 10px;
+  grid-area: header;
 }
 
 .sidebar {
   background-color: lightgreen;
+  border-radius: 10px;
+  grid-area: sidebar;
 }
 .hero-section {
   background-color: lightblue;
+  border-radius: 10px;
+  grid-area: hero-section;
 }
 
 .main-content {
   background-color: lightpink;
+  border-radius: 10px;
+  grid-area: main-content;
 }
 
 .gallery {
   background-color: lightcoral;
+  border-radius: 10px;
+  grid-area: gallery;
 }
 
 .popular-post {
   background-color: lightcyan;
+  border-radius: 10px;
+  grid-area: popular-post;
 }
 
 .feature-card {
   background-color: lightsalmon;
+  border-radius: 10px;
+  grid-area: feature-card;
 }
 
 .new-letters {
   background-color: lightyellow;
+  border-radius: 10px;
+  grid-area: news-letters;
 }
 .footer {
   background-color: lightslategray;
+  border-radius: 10px;
+  grid-area: footer;
 }
