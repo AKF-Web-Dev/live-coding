@@ -19,17 +19,29 @@ body {
   background-color: lightblue;
   border-radius: 20px;
   cursor: pointer;
+  display: flex;
+  align-items: center;
+  padding: 0px 2px;
+
+  box-shadow: inset 0px 0px 5px rgba(0, 0, 0, 0.5);
 
   /* style for transition */
 
-  transition-property: all;
+  /* transition-property: all;
   transition-duration: 2s;
   transition-timing-function: ease-in-out;
-  transition-delay: 0.5s;
+  transition-delay: 0.5s; */
 }
 
-.parent:hover {
-  /* background-color: lightgreen; */
-  width: 300px;
-  /* height: 30px; */
+.child {
+  height: 16px;
+  background-color: lightcoral;
+  border-radius: 18px;
+  width: 15%;
+  box-shadow: inset 0px 0px 5px rgba(0, 0, 0, 0.5);
 }
+/* .parent:hover {
+  background-color: lightgreen;
+  width: 300px;
+  height: 30px;
+} */
