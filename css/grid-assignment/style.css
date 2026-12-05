@@ -1,0 +1,50 @@
+*,
+html {
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+}
+
+.grid-parent {
+  display: grid;
+  gap: 10px;
+  min-height: 100vh;
+
+  /* Grid Templates */
+  grid-template-columns: 320px 1fr 320px;
+  grid-template-rows: 80px auto auto 80px;
+}
+
+.header {
+  background-color: lightslategray;
+}
+
+.sidebar {
+  background-color: lightgreen;
+}
+.hero-section {
+  background-color: lightblue;
+}
+
+.main-content {
+  background-color: lightpink;
+}
+
+.gallery {
+  background-color: lightcoral;
+}
+
+.popular-post {
+  background-color: lightcyan;
+}
+
+.feature-card {
+  background-color: lightsalmon;
+}
+
+.new-letters {
+  background-color: lightyellow;
+}
+.footer {
+  background-color: lightslategray;
+}
