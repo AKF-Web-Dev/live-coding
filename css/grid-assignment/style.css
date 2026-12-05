@@ -13,6 +13,13 @@ html {
   /* Grid Templates */
   grid-template-columns: 320px 1fr 320px;
   grid-template-rows: 80px auto auto 80px;
+
+  grid-template-areas:
+    "header header header"
+    "sidebar hero-section feature-card"
+    "sidebar main-content popular-post"
+    "news-letters gallery popular-post "
+    "footer footer footer";
 }
 
 .header {
