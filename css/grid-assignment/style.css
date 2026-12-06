@@ -55,10 +55,13 @@ html {
   background-color: lightpink;
   border-radius: 10px;
   grid-area: main-content;
+  padding: 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
 }
 
-.main-content-container {
-  width: 100%;
+.main-content-conatiner {
   display: flex;
   gap: 10px;
 }
@@ -69,8 +72,8 @@ html {
   background-color: blueviolet;
   border-radius: 10px;
 
-  height: 80px;
-  width: 150px;
+  height: 150px;
+  width: 400px;
   display: flex;
   justify-content: center;
   align-items: center;
