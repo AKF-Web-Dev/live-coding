@@ -1,0 +1,47 @@
+*,
+html {
+  box-sizing: border-box;
+}
+
+body {
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.box {
+  height: 150px;
+  width: 150px;
+  background-color: lightgreen;
+
+  /* Animation code */
+  animation-name: bgColor;
+  animation-duration: 3s;
+  animation-timing-function: ease;
+  animation-delay: 1s;
+
+  /* How many times an animation should run */
+  animation-iteration-count: infinite;
+
+  /* animation direction 
+  1. normal (starts from 0 to 100) default
+  2. reverse (starts from 100 to 0) 
+  3. alternate (plays forwards, then backword repeatedly
+  4. alternate-reverse (plays backword, then forward, repeatedly)
+  
+  */
+  animation-direction: alternate-reverse;
+}
+
+/* Place for keyframes */
+
+@keyframes bgColor {
+  from {
+    background-color: lightgreen;
+  }
+
+  to {
+    background-color: lightcoral;
+  }
+}
