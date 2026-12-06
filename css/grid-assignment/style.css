@@ -26,17 +26,29 @@ html {
   background-color: lightslategray;
   border-radius: 10px;
   grid-area: header;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-size: 2rem;
 }
 
 .sidebar {
   background-color: lightgreen;
   border-radius: 10px;
   grid-area: sidebar;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-size: 2rem;
 }
 .hero-section {
   background-color: lightblue;
   border-radius: 10px;
   grid-area: hero-section;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-size: 2rem;
 }
 
 .main-content {
@@ -73,21 +85,41 @@ html {
   background-color: lightcyan;
   border-radius: 10px;
   grid-area: popular-post;
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-size: 2rem;
 }
 
 .feature-card {
   background-color: lightsalmon;
   border-radius: 10px;
   grid-area: feature-card;
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-size: 2rem;
 }
 
 .new-letters {
   background-color: lightyellow;
   border-radius: 10px;
   grid-area: news-letters;
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-size: 2rem;
 }
 .footer {
   background-color: lightslategray;
   border-radius: 10px;
   grid-area: footer;
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-size: 2rem;
 }
