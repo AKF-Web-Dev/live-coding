@@ -96,7 +96,7 @@ html {
 
 .gallery-sub-container > div {
   height: 100px;
-  width: 250px;
+  width: 400px;
   background-color: aquamarine;
   border-radius: 10px;
   display: flex;
