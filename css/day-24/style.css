@@ -15,14 +15,29 @@ body {
   width: 150px;
   background-color: lightgreen;
 
+  /* short hand 
+  
+  animation: 
+            animation-name
+            animation-duration
+            animation-timing-function
+            animation-delay
+            animation-iteration-count
+            animation-direction
+            animation-fill-mode
+            animation-play-state
+  
+  */
+  animation: bgColor 3s ease 1s infinite alternate-reverse forwards paused;
+
   /* Animation code */
-  animation-name: bgColor;
-  animation-duration: 3s;
-  animation-timing-function: ease;
-  animation-delay: 1s;
+  /* animation-name: bgColor;
+  animation-duration: 3s; */
+  /* animation-timing-function: ease; */
+  /* animation-delay: 1s; */
 
   /* How many times an animation should run */
-  animation-iteration-count: infinite;
+  /* animation-iteration-count: 2; */
 
   /* animation direction 
   1. normal (starts from 0 to 100) default
@@ -31,17 +46,51 @@ body {
   4. alternate-reverse (plays backword, then forward, repeatedly)
   
   */
-  animation-direction: alternate-reverse;
+  /* animation-direction: alternate-reverse; */
+
+  /* 1. forwards (keeps the style from the final keyframes when the animation stops)
+  2. backwords (keeps the first style when the animation stops)
+  3. both
+  
+  
+  */
+  /* animation-fill-mode: forwards; */
 }
 
-/* Place for keyframes */
+/* Place for keyframes from and to */
 
-@keyframes bgColor {
+/* @keyframes bgColor {
   from {
     background-color: lightgreen;
   }
 
   to {
     background-color: lightcoral;
+  }
+} */
+
+.box:hover {
+  animation-play-state: running;
+}
+@keyframes bgColor {
+  0% {
+    background-color: lightcyan;
+  }
+  25% {
+    width: 200px;
+    height: 200px;
+  }
+  50% {
+    border-radius: 50%;
+  }
+  75% {
+    border: 5px double red;
+  }
+  100% {
+    background-color: black;
+    height: 360px;
+    width: 360px;
+    border-radius: 0;
+    transform: rotate(180deg);
   }
 }
