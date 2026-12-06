@@ -12,7 +12,7 @@ html {
 
   /* Grid Templates */
   grid-template-columns: 320px 1fr 320px;
-  grid-template-rows: 80px auto auto 80px;
+  grid-template-rows: 80px 320px 250px 300px 80px;
 
   grid-template-areas:
     "header header header"
@@ -82,8 +82,27 @@ html {
   background-color: lightcoral;
   border-radius: 10px;
   grid-area: gallery;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  padding: 20px;
 }
 
+.gallery-sub-container {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.gallery-sub-container > div {
+  height: 100px;
+  width: 250px;
+  background-color: aquamarine;
+  border-radius: 10px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
 .popular-post {
   background-color: lightcyan;
   border-radius: 10px;
