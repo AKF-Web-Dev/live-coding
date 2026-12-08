@@ -9,3 +9,6 @@
 7. translate3d(X, Y, Depth) => it changes form 3 dimention
 8. rotateX() => rotate it forward or backword
 9. rotateY() => rotate it from left to right
+10. rotateZ()=> rotate it like a normal 2d rotation
+11. prespective = it should be add inside the parent conainter, it creates depth
+12. transform-style(1. flat (default value) or 3d) => Allow child element to exit in 3d

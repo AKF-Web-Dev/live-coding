@@ -27,7 +27,7 @@ body {
 .child {
   width: 240px;
   height: 240px;
-  border-radius: 50%;
+  /* border-radius: 50%; */
   background-color: lightcoral;
   animation: size 4s ease infinite;
 }
@@ -40,9 +40,9 @@ body {
 
 @keyframes size {
   from {
-    transform: rotateY(0deg) rotateX(0deg);
+    transform: rotateZ(0deg);
   }
   to {
-    transform: rotateY(360deg) rotateX(360deg);
+    transform: rotateZ(360deg);
   }
 }
