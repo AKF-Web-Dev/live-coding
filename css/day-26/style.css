@@ -22,6 +22,20 @@ body {
   display: flex;
   justify-content: center;
   align-items: center;
+  perspective: 500px;
+  transform-style: preserve-3d;
+
+  animation: parent 4s ease infinite;
+}
+
+@keyframes parent {
+  0%,
+  100% {
+    transform: rotateX(0deg) rotateY(0deg);
+  }
+  50% {
+    transform: rotateX(45deg) rotateY(45deg);
+  }
 }
 
 .child {
@@ -29,20 +43,14 @@ body {
   height: 240px;
   /* border-radius: 50%; */
   background-color: lightcoral;
-  animation: size 4s ease infinite;
+  animation: child 4s ease infinite;
 }
-/* .child:hover {
-  animation-play-state: running;
-
-
-  transform: translate3d(100px, 50px, 100px);
-} */
-
-@keyframes size {
-  from {
-    transform: rotateZ(0deg);
+@keyframes child {
+  0%,
+  100% {
+    transform: translateZ(60px) rotateY(0deg);
   }
-  to {
-    transform: rotateZ(360deg);
+  50% {
+    transform: translateZ(100px) rotateY(80deg);
   }
 }
