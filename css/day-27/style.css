@@ -42,5 +42,12 @@ body {
   color: white;
   font-size: 20px;
   font-weight: bold;
-  background: radial-gradient(ellipse, orange, purple, pink);
+  background: radial-gradient(circle, yellow, orange, darkred);
+}
+
+.conic {
+  color: white;
+  font-size: 20px;
+  font-weight: bold;
+  background: conic-gradient(from 180deg, red, blue, green, yellow);
 }

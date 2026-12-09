@@ -33,3 +33,5 @@ A gradient is a smooth transition between two or more colors
      2. ellipse  
      color1, color2, color3)
   3. conic-gradient:
+  - a conic gradient transition between colors, arround a centeral point, similar to the colors on a spinning wheel
+  - backgound: conic-gradient(red, yellow, blue, black)
