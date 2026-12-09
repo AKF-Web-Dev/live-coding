@@ -23,5 +23,13 @@ A gradient is a smooth transition between two or more colors
       - 90deg => left to right
       - 180deg => top to bottom
       - 270deg => right to left
+
+    color stops: you can control exactly where each color begins and ends using percentage.
+
+    background: linear-gradient(to right, blue 0%, purple 50%, pink 100%)
   2. radial-gradient:
+  - it spreads outward from a centeral point usually in a circular elliptical shape
+  - background: radial-gradient(shape, 1. circle  
+     2. ellipse  
+     color1, color2, color3)
   3. conic-gradient:

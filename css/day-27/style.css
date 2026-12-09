@@ -18,6 +18,7 @@ body {
   display: flex;
   justify-content: center;
   align-items: center;
+  gap: 20px;
 }
 
 .container > div {
@@ -35,4 +36,11 @@ body {
   font-size: 20px;
   font-weight: bold;
   background: linear-gradient(270deg, red, blue);
+}
+
+.radial {
+  color: white;
+  font-size: 20px;
+  font-weight: bold;
+  background: radial-gradient(ellipse, orange, purple, pink);
 }
