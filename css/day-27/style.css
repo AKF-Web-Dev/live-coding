@@ -31,4 +31,8 @@ body {
 
 /* 1. Linear Gradient */
 .linear {
+  color: white;
+  font-size: 20px;
+  font-weight: bold;
+  background: linear-gradient(270deg, red, blue);
 }
