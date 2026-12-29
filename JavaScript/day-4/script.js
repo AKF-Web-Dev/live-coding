@@ -38,3 +38,41 @@ let info =
 let keyword = info.includes("speech");
 
 console.log(keyword);
+
+// trim() = it remove the spaces
+
+let data = "     This is just a test.    ";
+console.log("Before trim: ", data.length);
+
+let trimed = data.trim();
+console.log("After trim:", trimed.length);
+console.log(trimed);
+
+// slice()
+
+let data1 = "Full Stack Web Developer";
+let slicedData = data1.slice(0, 10);
+
+console.log("Sliced Data:", slicedData);
+
+// Spite()
+let splitedData = data1.split(" ");
+console.log("Splited Data: ", splitedData);
+
+let joinedData = splitedData.join("-");
+console.log(joinedData);
+
+let name1 = "ahmad";
+
+// let slicedName = name1.slice(2);
+
+let name2 = "baman";
+
+let part1 = name2.charAt(0).toUpperCase() + name2.slice(1);
+let part2 = name2.slice(1);
+
+let fullName = part1 + part2;
+
+console.log(part1);
+// console.log(part2);
+// console.log(fullName);
