@@ -1,7 +1,7 @@
 // 1. If else statement
 
 let fullName = "Fahim Naseri";
-let salary = 30000;
+let salary = 10000;
 let currency = "AFG";
 let tax;
 
@@ -9,9 +9,9 @@ let tax;
 
 if (fullName === "Fahim Naseri" && salary <= 5000) {
   tax = "0%";
-} else if (salary > 5000 || salary < 10000) {
+} else if (salary > 5000 && salary <= 10000) {
   tax = "5%";
-} else if (salary > 10000 || salary <= 20000) {
+} else if (salary > 10000 && salary <= 20000) {
   tax = "15%";
 } else {
   tax = "30%";
@@ -25,7 +25,6 @@ console.log(
 
 // let taxGroup = salary > 6000 || salary < 10000 ? "5%" : "0%";
 // taxGroup = salary > 11000 || salary <= 20000 ? "10%" : "5%";
-
 // console.log("Your tax is:", taxGroup);
 
 if (fullName === "Fahim Naseri") {
